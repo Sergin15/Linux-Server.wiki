@@ -16,3 +16,7 @@ Neste guia, usarei a VM VirtualBox na minha máquina Windows, mas funciona da me
 * RAM Instalada: 8,00 GB (utilizável: 7,89 GB);
 * Sistema Operacional: Windows 10 Home Single Language (64 bits);
 * Disco Rígido: HD 1TB;
+
+***
+
+ > Próxima Página.

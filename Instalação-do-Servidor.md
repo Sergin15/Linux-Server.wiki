@@ -10,3 +10,13 @@ _Por padrão, o arquivo baixado vai para a pasta de downloads do seu computador,
 ## Criar a Máquina Virtual
 
 Nesta etapa iremos criar e configurar nossa máquina virtual no VirtualBox.
+
+
+
+
+
+***
+* [Próxima Página >>](https://sergio.com)
+
+
+* [Home](https://github.com/Sergin15/Linux-Server/wiki)

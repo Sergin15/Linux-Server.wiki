@@ -19,4 +19,4 @@ Neste guia, usarei a [VM VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
 
 ***
 
- [Próxima Página >>](https://github.com/Sergin15/Linux-Server/wiki/Instala%C3%A7%C3%A3o-do-Servidor)
+ [Próxima Página >>](https://github.com/Sergin15/Linux-Server/wiki/1.-Instalacao-do-Servidor)

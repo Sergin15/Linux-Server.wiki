@@ -16,7 +16,7 @@ Nesta etapa iremos criar e configurar nossa máquina virtual no VirtualBox.
 
 
 ***
-* [Próxima Página >>](https://sergio.com)
+[Próxima Página >>](https://sergio.com)
 
 
-* [Home](https://github.com/Sergin15/Linux-Server/wiki)
+[Home](https://github.com/Sergin15/Linux-Server/wiki)

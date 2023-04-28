@@ -1,3 +1,4 @@
+# Servidor Linux (Ubuntu 22.04.2 LTS)
 
 ![capa](https://user-images.githubusercontent.com/124715236/235155900-d47c51eb-ebb6-4ee9-9ca0-9462caaf436d.jpg)
 
